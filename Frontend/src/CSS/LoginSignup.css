@@ -1,0 +1,81 @@
+.loginsignup {
+    width: 100%;
+    height: 100vh;
+    padding-top: 50px;
+    background: #47fdae;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.loginsignup-container {
+    width: 450px;
+    height: 550px;
+    padding: 40px 60px;
+    background: white;
+    border-radius: 20px;
+    padding-bottom: 100px;
+}
+
+.loginsignup-container h1 {
+    margin: 10px 0px;
+}
+
+.loginsignup-field {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    margin-top: 30px;
+}
+
+.loginsignup-field input {
+    height: 50px;
+    border-radius: 10px;
+    width: 100%;
+    padding-left: 20px;
+    border: 1px solid #c9c9c9;
+    font-size: 18px;
+    font-weight: 500;
+    color: #5c5c5c;
+    outline: none;
+    cursor: pointer;
+}
+
+.loginsignup-login {
+    margin-top: 20px;
+    font-size: 18px;
+    font-weight: 500;
+    color: #5c5c5c;
+}
+
+button {
+    height: 50px;
+    width: 350px;
+    color: white;
+    background:#ff4141;
+    text-align: center;
+    border-radius: 10px;
+    cursor: pointer;
+    font-size: 20px;
+    font-weight: 500;
+    margin-bottom: 10px;
+}
+
+button:hover {
+    background: rgb(247, 165, 145);
+}
+
+.loginsignup-login span {
+    color: #ff4141;
+    font-weight: 600;
+}
+
+.loginsignup-agree {
+    display: flex;
+    align-items: center;
+    margin-top: 25px;
+    gap: 20px;
+    font-size: 18px;
+    font-weight: 500;
+    color: #5c5c5c;
+}
